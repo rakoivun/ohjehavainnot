@@ -1,0 +1,135 @@
+[
+  {
+    "havainto": 1,
+    "nimi": "Kela · matka-ajat ja lomakelinkki",
+    "url": "https://www.kela.fi/liikkuvuusavustus",
+    "poimi": "edestakainen työmatka kestää",
+    "sha256": "e62e0914397857d4839a723f24ab4eb2a369798c9913104ce44338b9f283d02c",
+    "lomake": "https://www.tyj.fi/wp-content/uploads/2025/04/Liikkuuusavustushakemus.pdf"
+  },
+  {
+    "havainto": 1,
+    "nimi": "TYJ ja Kela · hakemus, sivu 2",
+    "url": "https://www.tyj.fi/wp-content/uploads/2025/04/Liikkuuusavustushakemus.pdf#page=2",
+    "sha256": "de8b49eda0dd55bb4af43f5d23a040df7a45f813e4522385355f987c391660b7"
+  },
+  {
+    "havainto": 1,
+    "nimi": "Finlex · työttömyysturvalaki 8 luku 1 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2002/1290#part_3__chp_8__sec_1",
+    "poimi": "liikkuvuusavustuksen myöntämisen edellytyksenä",
+    "sha256": "75a68fbe04e2dc87c6a898a136be90afab46d25d8742b28a197409cdea319a00"
+  },
+  {
+    "havainto": 2,
+    "nimi": "Työmarkkinatori · kirjallinen selvitys",
+    "url": "https://tyomarkkinatori.fi/tyonantajat-ja-yrittajat/tietoa-tyonantajuudesta-ja-yrittajyydesta/tyonantajuus/tyonantajana-toimiminen/tyonantajan-oikeudet-ja-velvollisuudet",
+    "poimi": "palkanmaksukauden",
+    "sha256": "42c899940466f02709a9bfd243753a102623466e666a4cae2c5a0477c5e3525b"
+  },
+  {
+    "havainto": 2,
+    "nimi": "Finlex · työsopimuslaki 2 luku 4 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2001/55#chp_2__sec_4",
+    "poimi": "^työnantajan on annettava työntekijälle kirjallinen selvitys työnteon|selvitystä ei tarvitse antaa|pääasialliset työtehtävät|noudatettava työaika|edellä 3 momentin 1–8 kohdassa",
+    "sha256": "81e943f3182a96bf10af60bca64f12b759feffdc23063a3ca090def71c001e45"
+  },
+  {
+    "havainto": 3,
+    "nimi": "Työmarkkinatori · tuki 55 vuotta täyttäneiden palkkaamiseen",
+    "url": "https://tyomarkkinatori.fi/lisatietoa-palveluista/55-vuotta-tayttaneiden-tyollistamistuki",
+    "poimi": "työsuhteessa olevien työntekijöiden määrä",
+    "sha256": "242b92c315926040a150ade3d8cbb397d402f7504b0534ecf8b3b1aadbcee8dd"
+  },
+  {
+    "havainto": 3,
+    "nimi": "Finlex · järjestämislaki 95 §",
+    "url": "https://www.finlex.fi/fi/lainsaadanto/2023/380#chp_10__sec_95",
+    "poimi": "työnantaja on tuen hakemista edeltäneiden 12 kuukauden aikana irtisanonut",
+    "sha256": "e0ad3287a87e46d9b4544fcbdd92cd719759927317d0a1b930bf3d644e2c3220"
+  },
+  {
+    "havainto": 4,
+    "nimi": "Turku · työnhakijan yhteystietosivu",
+    "url": "https://www.turku.fi/tyonhakijoille-ja-tyontekijoille/turun-tyollisyysalueen-yhteystiedot-1",
+    "poimi": "^ma, ke|^ti klo|henkilöasiakkaiden puhelinpalvelu",
+    "sha256": "31f47409c703f34216d2984e0aea7b5689d3257eb51f0e41c16baba8e0965839"
+  },
+  {
+    "havainto": 4,
+    "nimi": "Turku · alueen yhteystietosivu",
+    "url": "https://www.turku.fi/turun-tyollisyysalueen-yhteystiedot",
+    "poimi": "^ma-pe klo|henkilöasiakkaiden puhelinpalvelu",
+    "sha256": "6ce39df2dd948002817dceb91729945f9c22f245a0178c4769210cd164ae97f0"
+  },
+  {
+    "havainto": 5,
+    "nimi": "Työmarkkinatori · työnhaku toisessa maassa",
+    "url": "https://tyomarkkinatori.fi/lisatietoa-palveluista/tyonhaku-toisessa-eu-tai-eta-maassa-tai-sveitsissa",
+    "poimi": "kun saavut kohdemaahan",
+    "sha256": "66b2416d3a56e27a3d10cc1e47afc04fcbee25fc459da43bb08bfb0e6ecce3cc"
+  },
+  {
+    "havainto": 5,
+    "nimi": "Turku · työnhaku toisessa maassa",
+    "url": "https://www.turku.fi/tyonhakijoille-ja-tyontekijoille/tyonhaku-toisessa-eu-tai-eta-maassa-tai-sveitsissa",
+    "poimi": "kun saavut kohdemaahan",
+    "sha256": "66b2416d3a56e27a3d10cc1e47afc04fcbee25fc459da43bb08bfb0e6ecce3cc"
+  },
+  {
+    "havainto": 5,
+    "nimi": "Työmarkkinatori · muuttajan muistilista",
+    "url": "https://tyomarkkinatori.fi/henkiloasiakkaat/tietoa-tyoelamasta/kansainvalisyys/toihin-tai-harjoitteluun-ulkomaille/maastamuuttajan-muistilista",
+    "poimi": "kohdemaan työvoimapalveluihin",
+    "sha256": "483fd5e789940a219ef7882a36c38b18ef65a105b6a2acf101eb137b20c9c26f"
+  },
+  {
+    "havainto": 5,
+    "nimi": "EU · työnhaun alkaminen",
+    "url": "https://europa.eu/youreurope/citizens/work/social-security-and-benefits/transferring-unemployment-benefits/index_fi.htm",
+    "poimi": "ilmoittautua työnhakijaksi kyseisen maan",
+    "sha256": "884ff39dcdf617103cdc7d7a3e4336aa7491aee3fb828b997897b0172e2159d8"
+  },
+  {
+    "havainto": 5,
+    "nimi": "Kela · U2",
+    "url": "https://www.kela.fi/tyottomyystuki-ulkomaille-tai-suomessa",
+    "poimi": "ilmoittaudu paikallisille",
+    "sha256": "44c541060271eb3fb7f36c0759fe46227c714d54f1bfcf18ed85c91c2f94447b"
+  },
+  {
+    "havainto": 6,
+    "nimi": "Työmarkkinatori · yritystoiminnan kesto",
+    "url": "https://tyomarkkinatori.fi/henkiloasiakkaat/tietoa-tyoelamasta/tyottomyysturva/toimintaohjeet-kun-tyo-alkaa-tai-paattyy",
+    "poimi": "työllistymisestäsi myös työvoimaviranomaiselle",
+    "sha256": "52e871d3dbb7b2461ba40486db0c44f2a7f9d1525a126aa453237f98627e4c48"
+  },
+  {
+    "havainto": 6,
+    "nimi": "Työmarkkinatori · ruotsinkielinen ohje",
+    "url": "https://tyomarkkinatori.fi/sv/personkunder/information-om-arbetslivet/utkomstskydd-for-arbetslosa/instruktioner-nar-arbetet-inleds-eller-avslutas",
+    "poimi": "meddela också arbetskraftsmyndigheten",
+    "sha256": "3921fb5e2fb0566f7b887409c00ff458aecd2917c469999a86cbd9ed136824af"
+  },
+  {
+    "havainto": 6,
+    "nimi": "Työmarkkinatori · työnhaun muutos",
+    "url": "https://tyomarkkinatori.fi/ohjeet-ja-tuki/henkiloasiakkaat/asiointi-osion-ohjeet/tyonhaun-muutos-tai-paattaminen/nain-ilmoitat-muutoksesta-tai-paatat-tyonhakusi",
+    "poimi": "jos et pysty ilmoittamaan|valitse muutos|pääset ilmoittamaan|yrittäj|yritystoimin",
+    "sha256": "702738cf6b111415ee62d0ccd85bdc695aaece412055d8e190a84abf47ee511e"
+  },
+  {
+    "havainto": 7,
+    "nimi": "Turku · rekrytointi",
+    "url": "https://www.turku.fi/yrityksille-yrittajille-ja-tyonantajille/tyontekijan-rekrytointi",
+    "poimi": "kaupungin kesätyösetelit",
+    "sha256": "691904a78effebf7634a6a321a67ed2bd6f0525d85894da426338e710cd8d7d0"
+  },
+  {
+    "havainto": 7,
+    "nimi": "Turku · kesätyöseteli",
+    "url": "https://www.turku.fi/nuoret/nuorten-kesatyoseteli",
+    "poimi": "kesätyöseteleitä vuosina",
+    "sha256": "98022717680169ee6be773e5d1b228c174fbd45a1cba179965f077c64ea7516a"
+  }
+]
